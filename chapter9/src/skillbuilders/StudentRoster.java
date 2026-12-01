@@ -2,10 +2,9 @@ package skillbuilders;
 
 import java.util.Scanner;
 
-public class StudentRoster
-{
-	public static void main(String[] args) 
-	{
+public class StudentRoster {
+
+	public static void main(String[] args) {
 		Scanner input = new Scanner(System.in);
 		
 		int numStudents;
@@ -30,6 +29,7 @@ public class StudentRoster
             System.out.println(students[i]);
         }
 
+		
 	}
 
 }
